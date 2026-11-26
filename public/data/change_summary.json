@@ -1,0 +1,16 @@
+{
+    "region": "Singrauli Mining Region, India",
+    "before_date": "2020-03-06",
+    "after_date": "2025-03-05",
+    "model": "U-Net ResNet34 Advanced",
+    "validation_miou_percent": 48.37,
+    "validation_pixel_accuracy_percent": 67.81,
+    "validation_dataset": "LoveDA",
+    "total_valid_area_km2": 493.09,
+    "predicted_changed_area_km2": 219.71,
+    "predicted_change_percent": 44.56,
+    "new_barren_area_km2": 101.25,
+    "vegetation_to_barren_km2": 46.74,
+    "validation_status": "Experimental predictions",
+    "limitations": "Model predictions are not independently validated on Sentinel-2 imagery. Barren land does not necessarily indicate mining. Domain shift, seasonal variation and classification errors may affect change estimates."
+}

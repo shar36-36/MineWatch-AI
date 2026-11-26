@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+venv/
+dist/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.pyc
+.DS_Store
+backup_before_update/
+*.log
+public/assets/dashboard_terrain.jpg*
+*.backup

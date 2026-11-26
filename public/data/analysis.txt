@@ -1,0 +1,69 @@
+## 1. Overall predicted land-cover change
+
+- **Valid study area:** 493.09 km².
+- **Predicted changed area:** 219.71 km² (44.56%).
+- **Observation period:** 6 March 2020 to 5 March 2025.
+
+## 2. Significant class-wise net changes
+
+| Class | 2020 (km²) | 2025 (km²) | Net change (km²) |
+|---|---:|---:|---:|
+| Agriculture | 242.55 | 156.08 | -86.47 |
+| Barren | 26.59 | 116.00 | +89.41 |
+| Water | 31.31 | 35.61 | +4.30 |
+| Road | 0.64 | 2.45 | +1.81 |
+| Forest | 0.15 | 1.82 | +1.67 |
+| Background | 191.78 | 181.12 | -10.66 |
+| Building | 0.08 | 0.02 | -0.05 |
+
+Values are rounded independently.
+
+The dominant predicted net changes are agricultural
+decline and barren-land expansion.
+
+## 3. Barren-land and vegetation transitions
+
+- **Newly predicted barren area:** 101.25 km².
+- **Net barren increase:** 89.41 km².
+- **Vegetation-to-barren transition:** 46.74 km².
+- Vegetation-to-barren transitions represent 46.16%
+  of newly predicted barren land.
+- Combined predicted forest and agriculture area
+  decreased from approximately 242.70 to 157.90 km².
+
+Gross transitions and net class-area changes are
+different measurements. Their difference cannot
+establish specific land-cover conversion pathways.
+
+## 4. Potential environmental concerns
+
+- Predicted agricultural decline warrants investigation
+  of possible agricultural land-use changes.
+- Predicted barren expansion warrants investigation
+  of exposed soil, erosion and mining-related activity.
+- Predicted water and road changes require independent
+  verification before environmental impacts are inferred.
+- Predicted forest gains do not establish ecosystem
+  recovery or changes in carbon sequestration.
+
+These are potential monitoring concerns, not confirmed
+environmental impacts.
+
+## 5. Model limitations
+
+- **LoveDA validation mIoU:** 48.37%.
+- **Validation pixel accuracy:** 67.81%.
+- **Barren-class IoU:** 27.72%.
+- Predictions are not independently validated on
+  Sentinel-2 imagery.
+- Domain shift, seasonal variation and classification
+  errors may affect change estimates.
+- Barren land does not necessarily indicate mining.
+- HIGH verification priority is a prototype heuristic,
+  not a confirmed environmental risk rating.
+
+---
+
+*AI-generated analysis reviewed and corrected for
+numerical consistency and scientific interpretation.
+All results remain experimental.*

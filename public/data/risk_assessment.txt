@@ -1,0 +1,85 @@
+## 1. Potential environmental concerns
+
+The following findings are experimental model predictions
+and require independent verification.
+
+- **Agricultural decline:** Predicted net decrease of
+  86.47 km², equivalent to 17.54% of the valid study area
+  and approximately 35.65% of the original agricultural area.
+  This warrants investigation of agricultural land-use changes.
+
+- **Barren-land expansion:** Predicted net increase of
+  89.41 km², equivalent to 18.13% of the study area.
+  Barren land represents 23.52% of predicted 2025 land cover.
+  Potential soil exposure and mining-related changes
+  require independent investigation.
+
+- **Vegetation-to-barren transition:** 46.74 km²,
+  representing 46.16% of newly predicted barren land.
+  This identifies potential locations for further monitoring.
+
+- **Water-area change:** Predicted net increase of
+  4.30 km². Hydrological causes and consequences
+  cannot be established from these predictions alone.
+
+- **Road-area change:** Predicted net increase of
+  1.81 km². Higher-resolution imagery is recommended
+  to verify this result.
+
+- **Forest-area change:** Predicted net increase of
+  1.67 km², equivalent to 0.34% of the study area.
+  This does not establish ecosystem recovery or
+  changes in carbon sequestration.
+
+## 2. Verification priority
+
+**HIGH — Further investigation recommended**
+
+The prototype uses the following thresholds:
+
+| Predicted change | Verification priority |
+|---|---|
+| Below 10% | LOW |
+| 10% to below 30% | MODERATE |
+| 30% or above | HIGH |
+
+The predicted overall change of 44.56% exceeds
+the HIGH threshold.
+
+This is a prototype screening heuristic, not an
+independently validated environmental risk rating.
+
+## 3. Recommended monitoring measures
+
+| Measure | Purpose |
+|---|---|
+| Multi-temporal satellite validation | Verify predicted agricultural and barren-area changes using independently interpreted imagery. |
+| Ground-truth field surveys | Investigate predicted vegetation-to-barren transition locations. |
+| Higher-resolution imagery | Verify road, water and small-scale land-cover changes. |
+| Soil and dust monitoring | Assess potential impacts where exposed soil is independently confirmed. |
+| Community livelihood assessments | Investigate possible agricultural and socioeconomic impacts. |
+| Hydrological monitoring | Determine whether verified water-area changes have hydrological consequences. |
+
+These are proposed monitoring measures, not evidence
+that environmental damage has occurred.
+
+## 4. Uncertainties and limitations
+
+- **LoveDA validation mIoU:** 48.37%.
+- **Validation pixel accuracy:** 67.81%.
+- **Barren-class IoU:** 27.72%.
+- No independent validation on Sentinel-2 imagery.
+- Domain shift, seasonal variation and classification
+  errors may influence the predicted changes.
+- Barren land does not necessarily indicate mining.
+- Combined vegetation includes forest and agriculture.
+- Background cannot automatically be classified as
+  non-habitat or environmentally insignificant land.
+- Gross pixel transitions and net area changes
+  must not be interpreted interchangeably.
+
+---
+
+*AI-generated risk assessment reviewed and corrected
+for numerical consistency and scientific interpretation.
+All findings remain experimental.*

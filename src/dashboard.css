@@ -1,0 +1,140 @@
+/* Dashboard redesign — loaded after styles.css; selectors prefixed for precedence */
+.dash.cine{--f:#0D1C18;--ev:#20382F;--sg:#A8BE9F;--iv:#EAE5D2;--cu:#B77E55;min-height:100vh;color:var(--iv);
+ background:linear-gradient(180deg,#0D1C1873 0%,#0D1C1859 40%,#20382F80 100%),url(/assets/dashboard_terrain.webp) center/cover fixed,var(--f)}
+.dash.cine header{background:#0D1C18d9;backdrop-filter:blur(6px);border-bottom:1px solid #A8BE9F33;color:var(--iv);position:sticky;top:0;z-index:5}
+.dash.cine header a{color:var(--iv);font:400 1.6rem 'Cormorant Garamond',serif}.dash.cine header a i{color:var(--cu)}
+.dash.cine nav button{color:#EAE5D2b3;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;transition:color .25s,border-color .25s}.dash.cine nav button:hover{color:var(--iv)}.dash.cine nav .on{color:var(--iv);border-color:var(--cu)}
+.dash.cine main{max-width:1180px;padding:2.2rem 1.5rem 3rem}
+.dash.cine h2,.dash.cine h3{font:400 clamp(1.8rem,4vw,3rem)/1.1 'Cormorant Garamond',serif;color:var(--iv);margin:.2rem 0 .6rem}.dash.cine h3{font-size:1.6rem;color:var(--sg)}
+.dash.cine .warn{background:#B77E5518;border:0;border-left:2px solid var(--cu);color:#EAE5D2d9;font-size:.85rem;margin-bottom:1.2rem}
+.dash.cine .panel{background:#0D1C18b3;backdrop-filter:blur(10px);border:1px solid #A8BE9F2e;border-radius:4px;padding:clamp(1rem,3vw,2rem);box-shadow:0 20px 60px #0006}
+.dash.cine .fade{animation:dfade .5s ease both}@keyframes dfade{from{opacity:0;transform:translateY(12px)}}
+.dash.cine .mut,.dash.cine .decor{color:#EAE5D299}.dash.cine .decor{font-size:.72rem;letter-spacing:.06em;margin-top:1rem;text-align:right}
+.dash.cine .prio{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;margin:1.2rem 0;padding:1.2rem 1.6rem;border:1px solid var(--cu);background:linear-gradient(90deg,#B77E5533,transparent);border-radius:4px}
+.dash.cine .prio span{font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--sg)}.dash.cine .prio strong{font:600 3.2rem/1 'Cormorant Garamond',serif;color:var(--cu);letter-spacing:.08em}.dash.cine .prio p{margin:0;flex:1 1 280px;font-size:.88rem;color:#EAE5D2cc}
+.dash.cine .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.dash.cine .metric{padding:1.1rem 1.2rem;border:1px solid #A8BE9F2e;border-top:2px solid var(--sg);background:#20382F66;border-radius:3px;transition:transform .25s,border-color .25s,background .25s}
+.dash.cine .metric:hover{transform:translateY(-3px);border-color:#A8BE9F88;background:#20382Fa0}
+.dash.cine .metric small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sg)}.dash.cine .metric b{font:400 2.6rem/1.2 'Cormorant Garamond',serif;color:var(--iv)}.dash.cine .metric b i{font:400 .9rem Inter,sans-serif;color:var(--cu);margin-left:.3rem}
+.dash.cine .ph{background:#20382F88;border:1px dashed #B77E5588;color:#EAE5D2cc;border-radius:3px;min-height:180px}.dash.cine code{color:var(--sg)}
+.dash.cine table{color:var(--iv)}.dash.cine td,.dash.cine th{border-color:#A8BE9F26}.dash.cine th{color:var(--sg);font-weight:500;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}.dash.cine tbody tr{transition:background .2s}.dash.cine tbody tr:hover{background:#A8BE9F14}
+.dash.cine .chart text{fill:var(--iv)}
+.dash.cine .btn{background:var(--cu);color:#0D1C18;border-color:var(--cu);transition:transform .2s,filter .2s;margin:0 .6rem .8rem 0}.dash.cine .btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.dash.cine .btn.ghost{background:transparent;color:var(--iv);border-color:#EAE5D255}
+.dash.cine .ctl button{background:#20382F;color:var(--iv);border:1px solid #A8BE9F44;padding:.4rem .9rem;border-radius:3px;cursor:pointer;transition:background .2s}.dash.cine .ctl button:hover{background:#2c4b3f}.dash.cine input[type=range]{accent-color:var(--cu)}
+.dash.cine .cmp{border:1px solid #A8BE9F33;border-radius:3px}.dash.cine .cmp i{background:var(--iv);box-shadow:0 0 12px #0008}
+.dash.cine pre{background:#0D1C18aa;border:1px solid #A8BE9F26;color:#EAE5D2e6;border-radius:3px;font:.85rem/1.6 Inter,sans-serif}
+.dash.cine .bars u{background:linear-gradient(90deg,#20382F,var(--sg));color:#0D1C18;border-radius:2px;display:block;font-weight:500}.dash.cine .bars div{align-items:center}
+.dash.cine figure{border:1px solid #A8BE9F26;padding:.5rem;background:#0D1C1888;transition:transform .25s}.dash.cine figure:hover{transform:translateY(-3px)}.dash.cine figcaption{font-size:.8rem;color:var(--sg);padding-top:.4rem}
+.dash.cine .panel a{color:var(--sg)}.dash.cine .panel .btn{color:#0D1C18}
+@media(max-width:700px){.dash.cine header{padding:.8rem 1rem}.dash.cine .prio strong{font-size:2.4rem}.dash.cine main{padding:1.2rem .8rem}}
+@media(prefers-reduced-motion:reduce){.dash.cine .fade{animation:none}.dash.cine *{transition:none!important}}
+
+/* Full-width satellite comparison */
+.dash.cine .cmp {
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: 2500 / 1604;
+}
+
+.dash.cine .zoom img {
+  object-fit: contain;
+}
+
+/* AI insights and report formatting */
+.dash.cine .markdown-body {
+  font-size: .95rem;
+  line-height: 1.85;
+  overflow-x: auto;
+  padding: 1.2rem;
+  margin-bottom: 2rem;
+  background: #20382F33;
+  border: 1px solid #A8BE9F26;
+  border-radius: 4px;
+}
+
+.dash.cine .markdown-body strong {
+  color: #A8BE9F;
+  font-weight: 600;
+}
+
+.dash.cine .markdown-body h1,
+.dash.cine .markdown-body h2,
+.dash.cine .markdown-body h3 {
+  color: #EAE5D2;
+  margin: 1.5rem 0 .8rem;
+}
+
+.dash.cine .markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.dash.cine .markdown-body th {
+  background: #20382F;
+  color: #A8BE9F;
+}
+
+.dash.cine .markdown-body td,
+.dash.cine .markdown-body th {
+  padding: .85rem;
+  border: 1px solid #A8BE9F26;
+  text-align: left;
+}
+
+.dash.cine .markdown-body li {
+  margin-bottom: .6rem;
+}
+
+.dash.cine details summary {
+  cursor: pointer;
+  color: #A8BE9F;
+  padding: 1rem 0;
+}
+
+
+/* Fix secondary download button visibility */
+.dash.cine .panel .btn.ghost {
+  color: #A8BE9F;
+  border: 1px solid #A8BE9F88;
+  background: transparent;
+}
+
+.dash.cine .panel .btn.ghost:hover {
+  background: #20382F;
+  color: #EAE5D2;
+}
+
+.dashboard-intro {
+  background: linear-gradient(180deg, #05090C, #0D1C18);
+  padding: 15vh 6vw 10vh;
+  text-align: center;
+  color: #EAE5D2;
+}
+
+.dashboard-intro p {
+  color: #A8BE9F;
+  font-size: .75rem;
+  letter-spacing: .3em;
+}
+
+.dashboard-intro h2 {
+  font: 300 clamp(3rem, 7vw, 6rem)/1.1
+    'Cormorant Garamond', serif;
+  margin: 1.5rem 0;
+}
+
+.dashboard-intro span {
+  color: #A8BE9F;
+}
+
+.dashboard-embedded .dash.cine header {
+  position: relative;
+  top: auto;
+}
+
+.dashboard-embedded {
+  scroll-margin-top: 80px;
+}
+
