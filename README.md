@@ -94,3 +94,30 @@ The model has not been independently validated on the target Sentinel-2 imagery.
 ## Project status
 
 Experimental research prototype. Third-party image attribution and redistribution permissions should be verified before public release.
+
+## Image Credits & Attribution
+
+### Decorative Imagery
+
+| Image | Creator / Source | License |
+|---|---|---|
+| Blue Marble 2012 | NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring — [Original source](https://www.nasa.gov/image-article/blue-marble-2012/) | Public Domain |
+| India Satellite Imagery | NASA Blue Marble — [Original source](https://commons.wikimedia.org/wiki/File:India_BMNG.jpg) | Public Domain |
+| Bingham Canyon Mine, 2018 | Eric Prado — [Original source](https://commons.wikimedia.org/wiki/File:Bingham_Canyon_Mine,_2018.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Gouthamkhani Opencast Coal Mine | Nskjnv — [Original source](https://commons.wikimedia.org/wiki/File:Gouthamkhani_singareni_opencast.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+Images are used for decorative and illustrative purposes. Website presentation may include cropping, scaling and visual styling. The dashboard photograph has been converted to WebP format. Adapted Creative Commons images retain their respective licenses.
+
+Decorative photographs do not constitute scientific evidence of the Singrauli study area.
+
+### Scientific Satellite Imagery
+
+Contains modified Copernicus Sentinel-2 data (2020, 2025), processed for experimental land-cover segmentation and environmental change analysis.
+
+### Research Dataset
+
+LoveDA — Land-cover Domain Adaptive Semantic Segmentation Dataset.
+
+### Disclaimer
+
+MineWatch AI is a non-commercial academic research prototype. Use of third-party imagery does not imply endorsement by the respective creators or organisations.
